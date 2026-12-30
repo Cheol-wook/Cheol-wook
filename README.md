@@ -9,33 +9,32 @@
 
 ## Experience
 
-**Software Developer** · 2022.09 — Present
-
+**Software Developer** · 2022.09 — Present<br>
 제조업 품질관리(QMS) 및 생산관리(MES) 시스템과 웹 플랫폼을 개발하고 있습니다.
 
 ## Projects
 
 <p>
-  <img align="left" src="./assets/icons/sseosseum.webp" width="52" height="52" alt="">
+  <img align="left" src="./assets/icons/sseosseum.webp" width="56" height="56" alt="">
   <strong><a href="https://demic-studio.web.app/sseosseum/">썼음</a></strong>&nbsp; <img align="middle" src="./assets/badges/play.svg" height="22" alt="Google Play 출시"><br>
   어머니의 부탁으로 만든 오프라인 가계부
 </p>
 
 <p>
-  <img align="left" src="./assets/icons/cublenote.webp" width="52" height="52" alt="">
+  <img align="left" src="./assets/icons/cublenote.webp" width="56" height="56" alt="">
   <strong><a href="https://demic-studio.web.app/cublenote/">큐블노트</a></strong>&nbsp; <img align="middle" src="./assets/badges/preparing.svg" height="22" alt="출시 준비 중"><br>
   메모, 체크리스트, 연표를 조합하는 모듈형 메모장<br>
   스티커와 커버 이미지로 나만의 다이어리를 꾸밀 수 있습니다.
 </p>
 
 <p>
-  <img align="left" src="./assets/icons/research-idle.svg" width="52" height="52" alt="">
+  <img align="left" src="./assets/icons/research-idle.svg" width="56" height="56" alt="">
   <strong><a href="https://demic-studio.web.app/research-idle/">미지의 연구실</a></strong>&nbsp; <img align="middle" src="./assets/badges/building.svg" height="22" alt="개발 중"><br>
   생명체와 함께 연구소를 키우는 웹 인크리멘탈 게임
 </p>
 
 <p>
-  <img align="left" src="./assets/icons/sprite-walker.svg" width="52" height="52" alt="">
+  <img align="left" src="./assets/icons/sprite-walker.svg" width="56" height="56" alt="">
   <strong>Sprite Walker</strong>&nbsp; <img align="middle" src="./assets/badges/personal.svg" height="22" alt="개인 프로젝트 · 개발 중"><br>
   바탕화면 위를 자유롭게 돌아다니는 픽셀 캐릭터
 </p>
