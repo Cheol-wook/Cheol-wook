@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+<title>Sprite Walker</title>
+<rect width="64" height="64" rx="15" fill="#e7eeff"/>
+<g shape-rendering="crispEdges">
+<g transform="translate(8,21)"><path fill="#1a285d" d="M4 0H14V3H17V15H14V18H5V15H2V5H4ZM6 21H16V28H14V30H8V28H6Z"/><path fill="#678cff" d="M5 6H8V3H12V6H14V13H5ZM9 23H14V26H9Z"/></g>
+<g transform="translate(51,8) scale(-1,1)"><path fill="#1a285d" d="M4 0H14V3H17V15H14V18H5V15H2V5H4ZM6 21H16V28H14V30H8V28H6Z"/><path fill="#4175fb" d="M5 6H8V3H12V6H14V13H5ZM9 23H14V26H9Z"/></g>
+<path fill="#4975ff" d="M45 41H48V46H53V49H48V54H45V49H40V46H45ZM22 8H24V11H27V13H24V16H22V13H19V11H22Z"/>
+</g>
+</svg>
